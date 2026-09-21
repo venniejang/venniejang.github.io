@@ -10,7 +10,7 @@
     <h3>{{ item.title }}</h3><p class="institution">{{ item.sub_title }}</p><div class="entry-advisor">{{ item.description | markdownify }}</div>
     {% endif %}
     <p class="entry-date">{{ item.caption }}</p>
-    {% if item.theses %}<details class="theses"><summary>Academic details &amp; theses</summary><div class="entry-description">{{ item.description | markdownify }}</div>{% for thesis in item.theses %}<div class="thesis"><p class="thesis-label">{{ thesis.label }}</p><p>{{ thesis.title }}</p><p class="advisor">Advisor: Prof. {{ thesis.advisor }}</p></div>{% endfor %}</details>{% endif %}
+    {% if item.theses %}<details class="theses"><summary>Academic details &amp; thesis</summary><div class="entry-description">{{ item.description | markdownify }}</div>{% for thesis in item.theses %}<div class="thesis"><p class="thesis-label">{{ thesis.label }}</p><p>{{ thesis.title }}</p><p class="advisor">Advisor: Prof. {{ thesis.advisor }}</p></div>{% endfor %}</details>{% endif %}
   </div>
 </article>
 {% endfor %}
