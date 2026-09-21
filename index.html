@@ -1,0 +1,15 @@
+---
+layout: default
+active: home
+---
+{% include about.html %}
+<section class="home-publications" aria-labelledby="publications"><h2 id="publications">Publications</h2>{% include publications.html home=true %}</section>
+<div class="all-publications-link"><a href="{{ '/publications/' | relative_url }}">View all publications <span aria-hidden="true">→</span></a></div>
+<div class="academic-columns">
+{% for section in site.content %}
+<section class="list-container" aria-labelledby="{{ section.title | slugify }}">
+  <h2 id="{{ section.title | slugify }}">{{ section.title }}</h2>
+  {% include section-list.html content=section.content section_title=section.title %}
+</section>
+{% endfor %}
+</div>

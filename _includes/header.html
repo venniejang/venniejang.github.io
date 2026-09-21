@@ -1,0 +1,8 @@
+<header class="site-header wrapper">
+  <a class="wordmark" href="{{ '/' | relative_url }}"><span class="first-name">Sohyun</span> Jang<span class="wordmark-dot">.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}" {% if page.active == 'home' %}aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/publications/' | relative_url }}" {% if page.active == 'publications' %}aria-current="page"{% endif %}>Publications</a>
+    <a href="{{ site.cv_url }}" target="_blank" rel="noopener noreferrer" aria-label="CV (opens in a new tab)">CV <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>

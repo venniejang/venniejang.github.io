@@ -1,0 +1,24 @@
+{% assign groups = site.data.publications | group_by: 'category' %}
+{% for group in groups %}
+{% unless include.home and group.name == 'Posters' %}
+<section class="publication-section" aria-labelledby="{{ group.name | slugify }}">
+  <h3 class="category" id="{{ group.name | slugify }}">{{ group.name }}</h3>
+  {% for paper in group.items %}
+  <article class="publication {% if group.name == 'Conference & Journal Papers' %}publication-with-image{% endif %}">
+    {% if group.name == 'Conference & Journal Papers' %}<div class="publication-image">{% if paper.image and paper.image != '' %}<img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}">{% else %}<div class="image-placeholder" role="img" aria-label="Representative image to be added"><span>Research image</span></div>{% endif %}</div>{% endif %}
+    <div class="publication-copy">
+    
+    {% if include.home %}<h4 class="paper-title">{{ paper.title }}</h4>{% else %}<h3>{{ paper.title }}</h3>{% endif %}
+    <p class="authors">{{ paper.authors | escape | replace: 'Sohyun Jang', '<strong>Sohyun Jang</strong>' }}</p>
+    <p class="venue">{% if paper.venue_short == 'IEEE TVCG' %}<mark class="venue-highlight">{{ paper.venue_short }}</mark>{% else %}<span class="venue-short">{{ paper.venue_short }}</span>{% endif %}: {{ paper.venue }}{% if paper.note != '' %} <span class="publication-note">({% if paper.venue_short == 'IEEE TVCG' %}<strong>Top 7.3%</strong>; Presented at <strong>ISMAR 2026</strong>{% else %}{{ paper.note }}{% endif %})</span>{% endif %}</p>
+    <div class="paper-links" aria-label="Publication resources">
+    {% assign resource_names = 'DOI,Paper' | split: ',' %}
+    {% assign resource_keys = 'doi_url,paper_url' | split: ',' %}
+    {% for label in resource_names %}{% assign key = resource_keys[forloop.index0] %}{% if paper[key] != '' and paper[key] %}<a href="{{ paper[key] | escape }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>{% else %}<span class="pending-link" aria-disabled="true">{{ label }}</span>{% endif %}{% endfor %}
+    </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endunless %}
+{% endfor %}

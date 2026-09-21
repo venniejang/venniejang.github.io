@@ -1,0 +1,16 @@
+{% for item in include.content %}
+<article class="academic-entry">
+  <div class="entry-logo {% if item.logo == '/assets/images/seoultech.gif' %}seoultech-logo {% endif %}{% if item.short_name == 'GIST' %}gist-emblem{% endif %}">{% if item.logo and item.logo != '' %}<img src="{{ item.logo | relative_url }}" alt="{{ item.short_name | default: item.title | escape }} logo">{% else %}<span class="logo-placeholder" aria-hidden="true"></span>{% endif %}</div>
+  <div class="entry-body">
+    {% if include.section_title == 'Education' %}
+    <h3>{{ item.sub_title }}</h3>
+    <p class="institution">{{ item.title }}{% if item.short_name %} ({{ item.short_name }}){% endif %}</p>
+    {% if item.short_name == 'GIST' %}<p class="entry-advisor">Advisor: Prof. SeungJun Kim</p>{% else %}<p class="entry-advisor">Advisor: Prof. Jin-Woo Jeong</p>{% endif %}
+    {% else %}
+    <h3>{{ item.title }}</h3><p class="institution">{{ item.sub_title }}</p><div class="entry-advisor">{{ item.description | markdownify }}</div>
+    {% endif %}
+    <p class="entry-date">{{ item.caption }}</p>
+    {% if item.theses %}<details class="theses"><summary>Academic details &amp; theses</summary><div class="entry-description">{{ item.description | markdownify }}</div>{% for thesis in item.theses %}<div class="thesis"><p class="thesis-label">{{ thesis.label }}</p><p>{{ thesis.title }}</p><p class="advisor">Advisor: Prof. {{ thesis.advisor }}</p></div>{% endfor %}</details>{% endif %}
+  </div>
+</article>
+{% endfor %}

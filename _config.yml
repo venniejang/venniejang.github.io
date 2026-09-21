@@ -1,0 +1,67 @@
+version: 2
+name: Sohyun Jang
+title: M.S. Student in Artificial Intelligence
+description: Sohyun Jang is an M.S. student at GIST researching human-computer interaction, XR cognition, and technologies that bridge virtual and real experiences.
+lang: en
+url: "https://venniejang.github.io"
+baseurl: ""
+email: sohyun.jang@gm.gist.ac.kr
+linkedin_url: https://www.linkedin.com/in/sohyun-jang-6b29343b8/
+cv_url: https://drive.google.com/file/d/1KWkBP_tc4zSLOVG-xA65rqrz8Za-MDfW/view?usp=share_link
+about_profile_image: /assets/images/sohyun-jang.jpeg
+about_content: |
+  Hi, I'm Sohyun Jang, a master's student in **Artificial Intelligence** at the **Gwangju Institute of Science and Technology (GIST)**. I am a member of the <a href="https://sites.google.com/view/gist-hcis-lab/home?authuser=0" target="_blank" rel="noopener noreferrer"><strong>Human-Centered Intelligent Systems Lab</strong></a>, advised by **Prof. SeungJun Kim**.
+
+  My research interests lie in **Human–Computer Interaction (HCI)** and **cognition in Extended Reality (XR)**. I am interested in how people perceive, understand, and remember experiences that span physical and virtual spaces, and in designing interactive technologies that make the relationship and transitions between the virtual and the real more seamless and meaningful.
+
+content:
+  - title: Education
+    layout: list
+    content:
+      - title: Gwangju Institute of Science and Technology
+        logo: /assets/images/gist.png
+        short_name: GIST
+        sub_title: M.S. in Artificial Intelligence
+        caption: Aug. 2026 – Present
+        location: Gwangju, Korea
+        description: |
+          College of Artificial Intelligence, Department of AI
+
+          Advisor: Prof. SeungJun Kim
+      - title: Seoul National University of Science and Technology
+        logo: /assets/images/seoultech.gif
+        short_name: SeoulTech
+        sub_title: B.S. in Industrial and Information Systems Engineering & Applied Artificial Intelligence
+        caption: Feb. 2022 – Jun. 2026
+        location: Seoul, Korea
+        description: |
+          GPA: **4.21 / 4.5** · Graduated first in class
+        theses:
+          - title: Design and Evaluation of an Automatic Caption Generation System for Non-Speech Audio Information Based on Korean Onomatopoeia
+            label: Major thesis
+            advisor: Jin-Woo Jeong
+          - title: "EyeRest: An AI-Based Personalized Digital Fatigue Management System"
+            label: Double-major thesis
+            advisor: Kyoungwon Seo
+  - title: Research Experience
+    layout: list
+    content:
+      - logo: /assets/images/hcis.png
+        title: Research Assistant
+        sub_title: Human-Centered Intelligent Systems Lab · GIST
+        caption: Aug. 2026 – Present
+        description: "Advisor: Prof. SeungJun Kim"
+      - logo: /assets/images/hcis.png
+        title: Research Intern
+        sub_title: Human-Centered Intelligent Systems Lab · GIST
+        caption: Jul. 2025 – Aug. 2026
+        description: "Advisor: Prof. SeungJun Kim"
+      - logo: /assets/images/seoultech.gif
+        title: Undergraduated Intern
+        sub_title: Interaction Lab · SeoulTech
+        caption: 2024 – Mar. 2025
+        description: "Advisor: Prof. Jin-Woo Jeong"
+sass:
+  sass_dir: _sass
+  style: compressed
+exclude: [Gemfile, Gemfile.lock, vendor, scripts]

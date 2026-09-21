@@ -1,0 +1,8 @@
+<section class="intro-container" aria-labelledby="intro-title">
+  <div class="intro-copy">
+    <h1 id="intro-title"><span class="first-name">Sohyun</span> Jang</h1>
+    <div class="about-content">{{ site.about_content | markdownify }}</div>
+    <p class="contact-sentence">Feel free to reach out via <a href="mailto:{{ site.email }}">{{ site.email }}</a> or <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>. I'd be happy to connect.</p>
+  </div>
+  <figure class="portrait"><img src="{{ site.about_profile_image | relative_url }}" alt="Portrait of Sohyun Jang" width="150" height="193"></figure>
+</section>

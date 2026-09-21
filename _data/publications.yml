@@ -1,0 +1,23 @@
+# Paste URLs between the quotes to activate the corresponding links.
+- title: "Contextual Blocking Entities: Transformation of Guardian Boundaries in Virtual Reality"
+  authors: "Sohyun Jang, Seongjun Kang, Juwon Um, Jeongju Park, SeungJun Kim"
+  venue_short: IEEE TVCG
+  venue: Transactions on Visualization and Computer Graphics
+  note: "(Top 7.3%; Presented at ISMAR 2026)"
+  image: /assets/images/tvcg-cbe.gif
+  image_alt: "Animated demonstration of grid-based overlays and contextual blocking entities in virtual reality."
+  category: Conference & Journal Papers
+  year: 2026
+  status: Accepted
+  doi_url: ""
+  paper_url: ""
+- title: "Surf-Roll: Modulating Perceived Slipperiness and Stickiness through Finger–Surface Relative Motion"
+  authors: "Eunseo Kim, Semoo Shin, Seongjun Kang, Sohyun Jang, Jeongju Park, Juwon Um, SeungJun Kim"
+  venue_short: UIST Adjunct '26
+  venue: Adjunct Proceedings of the ACM Symposium on User Interface Software and Technology
+  note: ""
+  category: Posters
+  year: 2026
+  status: Accepted
+  doi_url: ""
+  paper_url: ""
