@@ -9,8 +9,8 @@
   category: Conference & Journal Papers
   year: 2026
   status: Accepted
-  doi_url: ""
-  paper_url: ""
+  doi_url: "https://doi.org/10.1109/TVCG.2026.3747447"
+  paper_url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11755433"
 - title: "Surf-Roll: Modulating Perceived Slipperiness and Stickiness through Finger–Surface Relative Motion"
   authors: "Eunseo Kim, Semoo Shin, Seongjun Kang, Sohyun Jang, Jeongju Park, Juwon Um, SeungJun Kim"
   venue_short: UIST Adjunct '26
@@ -19,5 +19,5 @@
   category: Posters
   year: 2026
   status: Accepted
-  doi_url: ""
-  paper_url: ""
+  doi_url: "https://doi.org/10.1145/3830397.3841801"
+  paper_url: "https://dl.acm.org/doi/pdf/10.1145/3830397.3841801"
